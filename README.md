@@ -1,44 +1,29 @@
-<div align="center">
-
-<img src="./public/assets/og-image.png" alt="T4URUS SOFTWARE — Solving Your IT Problems. Securing Your Future." width="760" />
-
-# TAURUS SOFTWARE (`T4URUS SOFTWARE`)
-
-**Solving Your IT Problems. Securing Your Future.**
-
-*Premium Software Q&A, IT Troubleshooting, and Custom Development — A Proud Sister Company of [Stratix IT](https://stratixit.netlify.app/).*
-
-![Next.js](https://img.shields.io/badge/Next.js-15.2-000000?style=flat-square&logo=nextdotjs&logoColor=00F0FF)
-![React](https://img.shields.io/badge/React-19-0A0A0A?style=flat-square&logo=react&logoColor=00F0FF)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.8-0B1B3D?style=flat-square&logo=typescript&logoColor=00F0FF)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-0A0A0A?style=flat-square&logo=tailwindcss&logoColor=00F0FF)
-![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL_%26_RLS-0B1B3D?style=flat-square&logo=supabase&logoColor=00F0FF)
-
-</div>
+<div align="center"> <img src="./taurus-logo.png" alt="TAURUS SOFTWARE Logo" width="180" />
+<p> <img src="https://img.shields.io/badge/Next.js-0A0A0A?style=for-the-badge&logo=nextdotjs&logoColor=00F0FF" alt="Next.js" /> <img src="https://img.shields.io/badge/React-0A0A0A?style=for-the-badge&logo=react&logoColor=00F0FF" alt="React" /> <img src="https://img.shields.io/badge/Tailwind_CSS-0A0A0A?style=for-the-badge&logo=tailwindcss&logoColor=00F0FF" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Supabase-0A0A0A?style=for-the-badge&logo=supabase&logoColor=00F0FF" alt="Supabase" /> <img src="https://img.shields.io/badge/MinIO-0A0A0A?style=for-the-badge&logo=minio&logoColor=00F0FF" alt="Min.io" /> <img src="https://img.shields.io/badge/playwright-0A0A0A?style=for-the-badge&logo=Playwright&logoColor=00F0FF" alt="Playwright" /> <img src="https://img.shields.io/badge/Netlify-0A0A0A?style=for-the-badge&logo=netlify&logoColor=00F0FF" alt="Netlify" /> <img src="https://img.shields.io/badge/Vercel-0A0A0A?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Vercel" /> </p> </div>
+</p> </div> <div align="center" a href="https://www.buymeacoffee.com/watchdoodiemovies" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important; width: 217px !important;" ></a></div>
 
 ---
+<div align="center"><center><h3>About TAURUS SOFTWARE</h3></center></div>
 
-## Overview
+**TAURUS SOFTWARE** is an IT software and technical support company focused on high-tech, reliable engineering and rapid problem-solving. Working alongside our sister company **[Stratix IT](https://www.google.com/search?q=https://stratixit.netlify.app/)** (hardware and core IT infrastructure), we deliver the software, application, and client-support layer for modern businesses.
 
-**TAURUS SOFTWARE** (`T4URUS SOFTWARE`) is the software engineering, technical Q&A, and IT support web platform built to complement [Stratix IT](https://stratixit.netlify.app/)'s infrastructure and hardware services.
+## Core Services
 
-This repository contains the Next.js App Router application, Tailwind CSS v4 cyber-minimalist design system, Supabase database schema, brand assets, and standalone Docker configuration for self-hosted deployment.
+| Service | Focus Area |
+| --- | --- |
+| **Custom Software Development** | Full-stack web applications, client portals, and internal tooling built for speed and maintainability. |
+| **Software Q&A Portal** | Structured technical guidance, reproducible fixes, and direct ticket escalation. |
+| **IT Troubleshooting & Automation** | End-to-end debugging, automated QA testing, and resilient cloud/VPS deployments. |
 
----
+## Engineering Stack
 
-## Tech Stack
+- **Frontend & UI:** Next.js (App Router), React, Tailwind CSS (`Space Grotesk` + `Inter`)
+- **Backend & Storage:** Supabase (PostgreSQL with Row Level Security) & Min.io (S3-compatible object storage)
+- **Testing & Delivery:** Playwright E2E automation, GitHub Actions CI/CD, Netlify & KVM VPS hosting
 
-| Layer | Technology |
-| :--- | :--- |
-| **Framework** | Next.js 15 (App Router, Turbopack), React 19, TypeScript 5 |
-| **Styling & Icons** | Tailwind CSS v4 (`@tailwindcss/postcss`), Lucide React |
-| **Database & Auth** | Supabase (`@supabase/supabase-js`, PostgreSQL + Row Level Security) |
-| **Object Storage** | MinIO (S3-compatible bucket `taurus-public-assets`) |
-| **Container & CI/CD** | Docker (`node:22-alpine` standalone), Coolify (Self-Hosted PaaS) |
-| **Control Panel & Proxy** | HestiaCP (Ubuntu 24.04 LTS, Nginx Reverse Proxy, Let's Encrypt SSL, DNS, Email) |
+## Working With Us
 
----
+- **Need Technical Support?** Submit an inquiry through our Q&A Portal (`/support`) with your issue category and urgency level.
+- **Hardware or Infrastructure Needs?** Visit our sister company at **[Stratix IT](https://www.google.com/search?q=https://stratixit.netlify.app/)**.
 
-## Core Pages & Routes
 
-- **`/` (Home):** Cyber-minimalist hero with `T4URUS` emblem watermark, Stratix IT trust banner, and core services grid (IT Troubleshooting, Software Q&A, Custom Development).
