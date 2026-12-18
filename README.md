@@ -1,6 +1,5 @@
-<div align="center"> <img src="./taurus-logo.png" alt="TAURUS SOFTWARE Logo" width="180" />
+<div align="center"> <img src="./public/assets/og-image.png" alt="TAURUS SOFTWARE Logo" width="500" height="900" />
 <p> <img src="https://img.shields.io/badge/Next.js-0A0A0A?style=for-the-badge&logo=nextdotjs&logoColor=00F0FF" alt="Next.js" /> <img src="https://img.shields.io/badge/React-0A0A0A?style=for-the-badge&logo=react&logoColor=00F0FF" alt="React" /> <img src="https://img.shields.io/badge/Tailwind_CSS-0A0A0A?style=for-the-badge&logo=tailwindcss&logoColor=00F0FF" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Supabase-0A0A0A?style=for-the-badge&logo=supabase&logoColor=00F0FF" alt="Supabase" /> <img src="https://img.shields.io/badge/MinIO-0A0A0A?style=for-the-badge&logo=minio&logoColor=00F0FF" alt="Min.io" /> <img src="https://img.shields.io/badge/playwright-0A0A0A?style=for-the-badge&logo=Playwright&logoColor=00F0FF" alt="Playwright" /> <img src="https://img.shields.io/badge/Netlify-0A0A0A?style=for-the-badge&logo=netlify&logoColor=00F0FF" alt="Netlify" /> <img src="https://img.shields.io/badge/Vercel-0A0A0A?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Vercel" /> </p> </div>
-</p> </div> <div align="center" a href="https://www.buymeacoffee.com/watchdoodiemovies" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important; width: 217px !important;" ></a></div>
 
 ---
 <div align="center"><center><h3>About TAURUS SOFTWARE</h3></center></div>
